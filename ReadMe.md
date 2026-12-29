@@ -71,12 +71,12 @@
 <!--github status-->
 
 <br/>
-<div align="center">
+<!-- <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=013220&height=60&section=header&text=GITHUB%20STATS&fontSize=24&fontColor=ffffff"/>
 </div>
-<br/>
+<br/> -->
 
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=daniloaugustosouza&show_icons=true&theme=gotham&count_private=true&hide_border=true" />
+  <!-- <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=daniloaugustosouza&show_icons=true&theme=gotham&count_private=true&hide_border=true" /> -->
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=daniloaugustosouza&theme=gotham&hide_border=true" />
 
